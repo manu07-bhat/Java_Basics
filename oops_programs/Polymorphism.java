@@ -86,3 +86,60 @@ public class Polymorphism {
     }
 
 }
+
+
+/*
+
+Difference Between Method Overloading and Method Overriding
+1. Polymorphism
+
+Method Overloading: Compile-time polymorphism.
+Method Overriding: Runtime polymorphism.
+
+2. Meaning
+
+Method Overloading: Same method name with different parameters.
+Method Overriding: Child class provides its own implementation of the parent class method.
+
+3. Classes
+
+Method Overloading: Can happen within the same class.
+Method Overriding: Happens between parent and child classes.
+
+4. Parameters
+
+Method Overloading: Parameters must be different.
+Method Overriding: Parameters must be the same.
+
+5. Return Type
+
+Method Overloading: Return type can be different if parameters are different.
+Method Overriding: Return type must be the same or a compatible covariant type.
+
+6. Decision
+
+Method Overloading: Method is selected at compile time.
+Method Overriding: Overridden method is selected at runtime.
+
+7. Inheritance
+
+Method Overloading: Inheritance is not required.
+Method Overriding: Inheritance is required.
+
+8. Example
+
+Method Overloading: add(int, int) and add(int, int, int).
+Method Overriding: Animal.sound() and Dog.sound().
+
+Easy way to remember:
+
+Overloading = Same method name, different parameters.
+Overriding = Same method signature, different implementation.
+
+
+
+
+
+
+
+*/
